@@ -272,6 +272,7 @@ int main() {
 			}
 			else {
 				cout << "Сначала нужно одолеть монстра" << endl;
+				cout << "pidor" << endl;
 			}
 			break;
 			
